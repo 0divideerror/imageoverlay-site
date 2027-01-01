@@ -1,0 +1,10 @@
+{
+  "versionName": "1.7.0",
+  "versionCode": 13301,
+  "apkUrl": "ImageOverlay-1.7.0.apk",
+  "sha256": "02eb3f028235aeee1505196647eb42ce033573b77848285c53ff680f5f6edacb",
+  "releaseNotes": {
+    "ja": "- 画像を直接追加・除外できるカード形式の一覧に変更し、長押しから指に追従するドラッグ操作で並べ替えられるようにしました。\n- プレビューの左右エリアのタップとスワイプで編集する画像を切り替えられるようにし、画像管理の操作配置を改善しました。\n- オーバーレイに角がわずかに丸い枠線を表示できる設定を追加しました。初期設定はOFFです。\n- 一覧から画像を除外した際に残りのカードを維持し、ちらつきを抑えました。\n- トリミングが未変更のときはリセット操作を無効にし、変更後にのみ操作できるようにしました。\n- 同じ設定が繰り返し指定された際の不要な状態変更と画像アクセス権の再取得を削減しました。",
+    "en": "- Manage images directly in a card-based gallery and reorder them with animated long-press drag and drop.\n- Switch the image being edited by tapping the side areas or swiping the preview, with clearer image-management controls.\n- Add an optional thin overlay frame with slightly rounded corners, off by default.\n- Reduce flicker when removing images by retaining the remaining gallery cards.\n- Enable crop reset only after the crop has been changed.\n- Avoid redundant state writes and image permission acquisition when unchanged settings are applied again."
+  }
+}
