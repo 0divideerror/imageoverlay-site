@@ -1,8 +1,8 @@
 {
   "versionName": "1.7.0-preview",
-  "versionCode": 14301,
-  "apkUrl": "ImageOverlay-1.7.0-preview-14301.apk",
-  "sha256": "88bd0f0a0998f15130e68130e5b60ed24741b6978bc2e68efe63bc32377e6e0f",
+  "versionCode": 14601,
+  "apkUrl": "ImageOverlay-1.7.0-preview-14601.apk",
+  "sha256": "361d99007688f07fce034f75e2a84f629670d27fe1526a08778642b35ddcbfb4",
   "releaseNotes": {
     "ja": "開発版。次の正式版に上書き更新できます。",
     "en": "Preview build. Install a newer stable release to switch back."
