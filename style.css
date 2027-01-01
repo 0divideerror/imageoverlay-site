@@ -9,3 +9,5 @@ section.block{padding:68px 0;border-top:1px solid var(--line)}h2{font-size:clamp
 @media(max-width:800px){.wrap{padding:0 20px}.hero{grid-template-columns:1fr;gap:32px;padding:48px 0 38px}.visual{min-height:auto;padding:24px}.phone{width:min(43%,190px)}.cards{grid-template-columns:1fr 1fr}.demo{grid-template-columns:1fr}.nav-links{gap:12px}.nav-links .desktop{display:none}section.block{padding:48px 0}.bottom{display:block}.bottom .button{margin-top:20px}}
 @media(max-width:480px){.cards{grid-template-columns:1fr}.hero h1{font-size:42px}.button{min-width:100%}.nav{min-height:64px}.visual{padding:18px}.brand{font-size:21px}.bottom{padding:22px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+.preview-version{font-size:17px;font-weight:700;color:var(--accent);margin:0 0 16px}
