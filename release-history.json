@@ -1,0 +1,77 @@
+[
+  {
+    "versionName": "1.6.0",
+    "changes": [
+      {
+        "category": "feature",
+        "ja": "複数の画像を選択し、並べ替えてページとして表示できるようになりました。",
+        "en": "Select multiple images and reorder them for paged display."
+      },
+      {
+        "category": "feature",
+        "ja": "画像ごとにトリミングとページ分割を設定でき、縦に連結して表示するモードも利用できます。",
+        "en": "Configure cropping and pagination per image, or display images in a vertically joined view."
+      },
+      {
+        "category": "feature",
+        "ja": "複数画像の構成と表示設定をマイセットとして保存・復元できます。",
+        "en": "Save and restore multi-image collections and display settings as My Sets."
+      }
+    ]
+  },
+  {
+    "versionName": "1.7.0",
+    "changes": [
+      {
+        "category": "feature",
+        "ja": "画像を直接追加・除外できるカード形式の一覧に変更し、長押しから指に追従するドラッグ操作で並べ替えられるようにしました。",
+        "en": "Manage images directly in a card-based gallery and reorder them with animated long-press drag and drop."
+      },
+      {
+        "category": "feature",
+        "ja": "プレビューの左右エリアのタップとスワイプで編集する画像を切り替えられるようにし、画像管理の操作配置を改善しました。",
+        "en": "Switch the image being edited by tapping the side areas or swiping the preview, with clearer image-management controls."
+      },
+      {
+        "category": "feature",
+        "ja": "オーバーレイに角がわずかに丸い枠線を表示できる設定を追加しました。初期設定はOFFです。",
+        "en": "Add an optional thin overlay frame with slightly rounded corners, off by default."
+      },
+      {
+        "category": "fix",
+        "ja": "一覧から画像を除外した際に残りのカードを維持し、ちらつきを抑えました。",
+        "en": "Reduce flicker when removing images by retaining the remaining gallery cards."
+      },
+      {
+        "category": "fix",
+        "ja": "トリミングが未変更のときはリセット操作を無効にし、変更後にのみ操作できるようにしました。",
+        "en": "Enable crop reset only after the crop has been changed."
+      },
+      {
+        "category": "fix",
+        "ja": "同じ設定が繰り返し指定された際の不要な状態変更と画像アクセス権の再取得を削減しました。",
+        "en": "Avoid redundant state writes and image permission acquisition when unchanged settings are applied again."
+      }
+    ]
+  },
+  {
+    "versionName": "1.8.0",
+    "changes": [
+      {
+        "category": "feature",
+        "ja": "端末設定・ライト・ダーク・ハイコントラストからカラーテーマを選べるようにしました。",
+        "en": "Choose system, light, dark, or high-contrast color themes."
+      },
+      {
+        "category": "feature",
+        "ja": "公式サイトの更新情報を確認できるようにしました。自動確認は初期設定で有効、プレビュー版の確認は任意です。",
+        "en": "Check the official site for updates. Automatic checks are enabled by default, with preview updates opt-in."
+      },
+      {
+        "category": "feature",
+        "ja": "アップデート確認とアプリについての画面から公式サイトにアクセスできるようにしました。",
+        "en": "Open the official website from the update and About screens."
+      }
+    ]
+  }
+]
