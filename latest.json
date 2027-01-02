@@ -1,10 +1,10 @@
 {
-  "versionName": "1.8.0",
-  "versionCode": 15301,
-  "apkUrl": "ImageOverlay-1.8.0.apk",
-  "sha256": "a9836da6d6241dc7e6c7870036c7743c7ccc26cf01c2a7decf3fc600a035ffda",
+  "versionName": "1.8.1",
+  "versionCode": 18801,
+  "apkUrl": "ImageOverlay-1.8.1.apk",
+  "sha256": "2f7f2f525c0fcd5de15932ca776f58f71c5adf22f1727f6fe4d4dc1e032d0d6a",
   "releaseNotes": {
-    "ja": "- 端末設定・ライト・ダーク・ハイコントラストからカラーテーマを選べるようにしました。\n- 公式サイトの更新情報を確認できるようにしました。自動確認は初期設定で有効、プレビュー版の確認は任意です。\n- アップデート確認とアプリについての画面から公式サイトにアクセスできるようにしました。",
-    "en": "- Choose system, light, dark, or high-contrast color themes.\n- Check the official site for updates. Automatic checks are enabled by default, with preview updates opt-in.\n- Open the official website from the update and About screens."
+    "ja": "- 正式版と開発版の更新順序を修正し、インストール可能な新しいバージョンだけを案内します。",
+    "en": "- Correct update ordering between stable and preview versions and offer only newer installable releases."
   }
 }

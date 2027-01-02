@@ -73,5 +73,15 @@
         "en": "Open the official website from the update and About screens."
       }
     ]
+  },
+  {
+    "versionName": "1.8.1",
+    "changes": [
+      {
+        "category": "fix",
+        "ja": "正式版と開発版の更新順序を修正し、インストール可能な新しいバージョンだけを案内します。",
+        "en": "Correct update ordering between stable and preview versions and offer only newer installable releases."
+      }
+    ]
   }
 ]
