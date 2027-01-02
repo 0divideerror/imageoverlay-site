@@ -47,8 +47,8 @@
       name="twitter:image"
       content="https://0divideerror.github.io/imageoverlay-site/assets/social-ja.jpg"
     />
-    <script type="module" crossorigin src="./assets/index-DGUpCqQ9.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-X4PbIY-0.css">
+    <script type="module" crossorigin src="./assets/index-D8Ng1H4x.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B1sRrmrl.css">
   </head>
   <body>
     <header>
@@ -56,6 +56,18 @@
       ><button id="language" type="button">English</button>
     </header>
     <main>
+      <aside class="card platform-note" aria-labelledby="platform-title">
+        <h2 id="platform-title" data-t="platform">iPhoneではSafariを推奨</h2>
+        <p data-t="platformHint">
+          Web版はシステムのピクチャ・イン・ピクチャ（PiP）を利用します。Androidではページ送りなどの操作が異なるため、専用アプリをおすすめします。
+        </p>
+        <a
+          id="android-link"
+          href="https://0divideerror.github.io/imageoverlay-site/"
+          data-t="androidLink"
+          >Android版アプリ・ダウンロード</a
+        >
+      </aside>
       <section class="card">
         <div class="section-title">
           <h1 data-t="images">画像</h1>
@@ -136,9 +148,20 @@
           ><button id="stop" data-t="stop">終了</button>
         </div>
         <p id="status" role="status" aria-live="polite"></p>
-        <p class="muted" data-t="limitations">
-          iPhoneではSafariで開いてください。位置・サイズはOS標準のPiP操作に従います。複数ページの動画はPiPの10秒送り・戻しで切り替えられます。非対応の場合はこの画面でページを変更して再表示してください。
-        </p>
+        <div class="usage">
+          <h3 data-t="usageTitle">表示・ページ送りについて</h3>
+          <ul>
+            <li data-t="startHint">
+              「表示」を押すと動画を準備してPiPを開始します。ブラウザから再操作を求められた場合は、もう一度押してください。
+            </li>
+            <li data-t="pageNavigation">
+              動画方式では、PiPの10秒送り・戻しが使える場合、1回の操作で1ページ切り替わります。ボタンが出ない場合は、この画面でページを選び直して再表示してください。
+            </li>
+            <li data-t="pipLimits">
+              操作ボタン・移動・サイズ変更はOSとブラウザの仕様に従います。ページごとの縦横比が異なる場合は、黒い余白が入ることがあります。
+            </li>
+          </ul>
+        </div>
       </section>
       <footer>
         <span data-t="privacy"
