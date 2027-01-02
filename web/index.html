@@ -9,7 +9,7 @@
     <meta name="referrer" content="no-referrer" />
     <meta
       http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; media-src blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+      content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self'; img-src 'self' blob: data: https://www.googletagmanager.com https://*.google-analytics.com; media-src blob:; connect-src https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com; object-src 'none'; base-uri 'none'; form-action 'none'"
     />
     <title>ImageOverlay Web</title>
     <link
@@ -47,7 +47,8 @@
       name="twitter:image"
       content="https://0divideerror.github.io/imageoverlay-site/assets/social-ja.jpg"
     />
-    <script type="module" crossorigin src="./assets/index-BsKkUbMZ.js"></script>
+    <script defer src="./analytics.js"></script>
+    <script type="module" crossorigin src="./assets/index-FvqyNV_0.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DSnlG_vl.css">
   </head>
   <body>
@@ -168,6 +169,19 @@
       <footer>
         <span data-t="privacy"
           >画像は端末内のみで処理され、再読み込みで解除されます。</span
+        >
+        <label>
+          <input type="checkbox" data-analytics-consent />
+          <span data-t="analytics">Google Analyticsによる利用状況の計測</span>
+        </label>
+        <span data-t="analyticsNote"
+          >日本のタイムゾーン（Asia/Tokyo）では初期有効です。ここで停止できます。閲覧・操作回数とブラウザ・接続情報がGoogleに送信されます。画像・ファイル名・編集設定は送信しません。</span
+        >
+        <a
+          href="https://policies.google.com/privacy"
+          rel="noreferrer"
+          data-t="googlePrivacy"
+          >Googleのプライバシーポリシー</a
         >
         <a
           href="https://github.com/0divideerror/ImageOverlayAndroid"
